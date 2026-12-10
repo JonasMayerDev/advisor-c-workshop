@@ -1,7 +1,5 @@
 # 🤖 C-Cheatsheet – Tanzroboter-Workshop
 
-> Vorschau: `Strg + Umschalt + V` · Suchen: `Strg + F` · Terminal: `Strg + Ö`
-
 **Inhalt:** [Terminal](#terminal--bauen) · [Grundgerüst](#grundger%C3%BCst) · [Datentypen](#datentypen--printf) · [Operatoren](#operatoren) · [Bedingungen](#bedingungen) · [Schleifen](#schleifen) · [Funktionen](#funktionen) · [Dateien](#mehrere-dateien) · [Makefile](#makefile) · [Pointer](#pointer) · [Strings](#strings) · [Heap](#stack--heap) · [Structs](#structs) · [Fehler](#h%C3%A4ufige-fehlermeldungen)
 
 ---
