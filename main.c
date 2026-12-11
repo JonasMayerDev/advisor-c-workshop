@@ -1,6 +1,22 @@
 #include <stdio.h>
+#include "countdown.h"
 
 // TODO - Aufgabe 2: Ergänze die Funktion we_will_rock
+/*
+int we_will_rock() {
+    int start;
+    scanf("%d", &start);
+    if (start < 0) return 0;
+
+    for (int i = start; i >= 0; i--) {
+        if (i % 3 == 0) printf("Clap!\n");
+        else printf("Stomp\n");
+    }
+    printf("We will Rock YOU!\n");
+
+    return start / 3 + 1;
+}
+*/
 
 // TODO - Aufgabe 4: Ergänze die Funktion choreografie 
 
@@ -8,8 +24,8 @@
 
 
 int main(void) {        // Hier startet jedes C-Programm
-
-    // TODO - Aufgabe 1: Ergänze ein printf statement, dass den Benutzer grüßt (z.B. "Hello World")
+    int times = we_will_rock(9);
+    printf("%d mal geklatscht.\n", times);
 
     return 0;           // 0 = alles hat geklappt
 }
